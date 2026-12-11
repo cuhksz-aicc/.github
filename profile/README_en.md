@@ -31,6 +31,6 @@ This organization is under construction. The first batch of repositories will co
 
 ## Contact
 
-Partnership and project proposals: **ciac4sai@cuhk.edu.cn**
+Partnership and project proposals: **marcuschan@cuhk.edu.cn**
 
 For technical questions, please open an issue in the relevant repository.

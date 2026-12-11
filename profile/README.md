@@ -32,6 +32,6 @@ Center for Academia‑Industry Innovation and Collaboration<br>
 
 ## 联系
 
-合作与项目提议：**ciac4sai@cuhk.edu.cn**
+合作与项目提议：**marcuschan@cuhk.edu.cn**
 
 技术问题请到对应仓库提 Issue。
