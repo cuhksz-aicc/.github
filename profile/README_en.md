@@ -2,9 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/cuhksz-aicc/.github/main/profile/assets/logo01.webp" width="560" alt="School of Artificial Intelligence, The Chinese University of Hong Kong, Shenzhen">
 
-<p><strong>AICC</strong><br>
-Center for Academia-Industry Innovation and Collaboration<br>
-School of Artificial Intelligence, The Chinese University of Hong Kong, Shenzhen</p>
+<p><strong>School of Artificial Intelligence, The Chinese University of Hong Kong, Shenzhen · Center for Academia-Industry Innovation and Collaboration (AICC)</strong></p>
 
 <p><a href="https://github.com/cuhksz-aicc/.github/blob/main/profile/README.md">中文</a> · <a href="https://sai.cuhk.edu.cn/en/page/80">Official website</a> · <a href="https://github.com/orgs/cuhksz-aicc/repositories">All repositories</a></p>
 
