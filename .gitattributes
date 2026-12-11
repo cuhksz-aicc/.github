@@ -1,0 +1,7 @@
+# 统一换行符，避免 Windows 下产生 CRLF 噪音 diff
+* text=auto eol=lf
+
+# 图片按二进制处理
+*.webp binary
+*.png binary
+*.jpg binary
