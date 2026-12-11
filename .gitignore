@@ -1,11 +1,11 @@
-# 内部调研与规划产物：不进入公开仓库
-/research/
-/docs/planning/
-/.scratch/
-
 # 系统与编辑器
 .DS_Store
 Thumbs.db
 .vscode/
 .idea/
 *.log
+
+# 本仓库只放公开门面。内部调研、规划与议题在私有仓库 cuhksz-aicc/org-internal。
+# 下面两条是保险：万一本目录里出现了本地草稿，不会被误提交。
+/.scratch/
+/research/
