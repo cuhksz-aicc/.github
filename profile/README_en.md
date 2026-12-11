@@ -12,13 +12,7 @@ School of Artificial Intelligence, The Chinese University of Hong Kong, Shenzhen
 
 ---
 
-**Practice-based AI education driven by real-world problems.** Course materials, student projects, and open-source output from industry collaborations live here.
-
-|  |  |
-| --- | --- |
-| Courses | AIE1901–1904 *AI Exploration I–IV* · AIE3901–3902 *AI in Practice* · AIE4901–4902 *AI Capstone* |
-| Student community | [TIDE Club](https://tide-club.github.io/project.github.io/) |
-| Industry collaboration | Real-world projects, joint R&D, open source, patents, and incubation |
+Practice courses cover AIE1901–1904 *AI Exploration I–IV*, AIE3901–3902 *AI in Practice*, and AIE4901–4902 *AI Capstone*; the student community is [TIDE Club](https://tide-club.github.io/project.github.io/); industry collaboration spans real-world projects, joint R&D, open source, patents, and incubation.
 
 ## Repositories
 
