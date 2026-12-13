@@ -14,11 +14,11 @@ Practice courses cover AIE1901–1904 *AI Exploration I–IV*, AIE3901–3902 *A
 
 ## Repositories
 
-A repository name prefix says what is inside:
+Naming convention for repository prefixes and their functions:
 
 | Prefix | Contents |
 | --- | --- |
-| `course-*` | One course’s lecture notes, assignment templates, and starter code |
+| `course-*` | Lecture notes, assignment templates, and starter code for the relevant courses |
 | `proj-*` | Outputs of student projects and academia-industry collaborations |
 | `ops-*` | The organization’s own operations and checklists |
 | `talk-*` | Slides, scripts, and run-of-show for external talks |

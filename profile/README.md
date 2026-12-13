@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/cuhksz-aicc/.github/main/profile/assets/banner.png" width="900" alt="香港中文大学（深圳）· 人工智能学院 · 产学研中心（AICC）">
+<img src="https://raw.githubusercontent.com/cuhksz-aicc/.github/main/profile/assets/banner.png" width="900" alt="香港中文大学（深圳）· 人工智能学院 · 产学研中心 AICC">
 
 <p><strong>香港中文大学（深圳）人工智能学院 · 产学研中心 · AICC</strong></p>
 
