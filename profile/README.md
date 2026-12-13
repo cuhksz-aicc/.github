@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/cuhksz-aicc/.github/main/profile/assets/logo01.webp" width="560" alt="香港中文大学（深圳）人工智能学院">
+<img src="https://raw.githubusercontent.com/cuhksz-aicc/.github/main/profile/assets/banner.png" width="900" alt="香港中文大学（深圳）· 人工智能学院 · 产学研中心（AICC）">
 
 <p><strong>香港中文大学（深圳）人工智能学院 · 产学研中心 · AICC</strong></p>
 
@@ -10,11 +10,11 @@
 
 ---
 
-实践课程覆盖 AIE1901–1904《AI 探索 I–IV》、AIE3901–3902《AI 实战》与 AIE4901–4902《AI 毕业设计》；学生社区为 [TIDE Club](https://tide-club.github.io/project.github.io/)；产业合作覆盖真实项目、联合研发、开源、专利与创业孵化。
+实践课程包括 AIE1901–1904《AI 探索 I–IV》、AIE3901–3902《AI 实战》与 AIE4901–4902《AI 毕业设计》；学生社区为 [TIDE Club](https://tide-club.github.io/project.github.io/)；产业合作覆盖真实项目、联合研发、开源、专利与创业孵化。
 
 ## 仓库
 
-本组织仍在建设中，首批仓库将覆盖：
+本组织仍在建设准备中，未来计划涵盖：
 
 | 前缀 | 内容 |
 | --- | --- |

@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/cuhksz-aicc/.github/main/profile/assets/logo01.webp" width="560" alt="School of Artificial Intelligence, The Chinese University of Hong Kong, Shenzhen">
+<img src="https://raw.githubusercontent.com/cuhksz-aicc/.github/main/profile/assets/banner.png" width="900" alt="The Chinese University of Hong Kong, Shenzhen · School of Artificial Intelligence · Center for Academia-Industry Innovation and Collaboration (AICC)">
 
 <p><strong>School of Artificial Intelligence, The Chinese University of Hong Kong, Shenzhen · Center for Academia-Industry Innovation and Collaboration (AICC)</strong></p>
 
